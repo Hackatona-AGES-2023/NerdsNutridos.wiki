@@ -2,7 +2,7 @@
 
 O NutriBill ajuda os usuários a planejar refeições saudáveis e equilibradas com base em suas preferências alimentares e orçamento disponível
 
-##Listas de Compras Inteligentes
+## Listas de Compras Inteligentes
 
 Com base nas refeições planejadas, o NutriBill gera listas de compras inteligentes, levando em consideração o orçamento do usuário.
 
