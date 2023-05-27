@@ -1,7 +1,7 @@
 ## Front-end
 
   - React
-  - TailWindCSS
+  - Tailwind
   - TypeScript
 
 ## Back-end
